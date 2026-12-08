@@ -1,0 +1,3 @@
+<seed:think>r</seed:think><seed:tool_call>
+<function=get_time>
+<parameter=tz>UTC<

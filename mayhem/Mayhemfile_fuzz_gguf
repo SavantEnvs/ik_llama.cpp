@@ -1,0 +1,12 @@
+project: savantenvs/ik_llama.cpp
+target: fuzz_gguf
+duration: 1200
+
+cmds:
+  - cmd: /mayhem/out/fuzz_gguf
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gguf/testsuite

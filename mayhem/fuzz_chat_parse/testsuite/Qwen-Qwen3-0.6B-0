@@ -1,0 +1,7 @@
+<think>
+User wants time.
+</think>
+
+<tool_call>
+{"name": "get_time", "arguments": {"tz": "Europe/Paris"}}
+</tool_call>

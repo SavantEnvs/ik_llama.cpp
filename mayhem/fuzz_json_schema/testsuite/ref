@@ -1,0 +1,1 @@
+{"anyOf":[{"$ref":"#/definitions/a"},{"type":"null"}],"definitions":{"a":{"type":"object","properties":{"x":{"enum":["p","q",1,true]}}}}}

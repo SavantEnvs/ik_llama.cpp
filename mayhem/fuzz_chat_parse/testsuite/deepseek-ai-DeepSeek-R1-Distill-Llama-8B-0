@@ -1,0 +1,4 @@
+#<think>hmm</think><｜tool▁calls▁begin｜><｜tool▁call▁begin｜>function<｜tool▁sep｜>get_time
+```json
+{"tz": "Europe/Paris"}
+```<｜tool▁call▁end｜><｜tool▁calls▁end｜>

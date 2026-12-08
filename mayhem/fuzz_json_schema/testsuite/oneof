@@ -1,0 +1,1 @@
+{"oneOf":[{"type":"string","format":"uuid"},{"type":"boolean"}],"prefixItems":[{"type":"string"}]}

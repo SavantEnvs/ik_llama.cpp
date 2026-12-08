@@ -1,0 +1,2 @@
+<|START_THINKING|>plan<|END_THINKING|><|START_ACTION|>[
+{"tool_call_id": "0", "tool_name": "get_time", "

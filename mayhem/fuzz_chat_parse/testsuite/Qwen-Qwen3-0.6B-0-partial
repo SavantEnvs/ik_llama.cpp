@@ -1,0 +1,6 @@
+<think>
+User wants time.
+</think>
+
+<tool_call>
+{"name": "get_time", "arguments

@@ -1,0 +1,1 @@
+<|tool_call_start|>[get_time(tz="UTC")]<|tool_call_end|>
