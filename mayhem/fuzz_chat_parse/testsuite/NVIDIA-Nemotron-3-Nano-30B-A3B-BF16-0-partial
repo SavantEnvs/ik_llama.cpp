@@ -1,0 +1,5 @@
+<think>a</think><tool_call>
+<function=get_time>
+<parameter=tz>
+UTC
+</

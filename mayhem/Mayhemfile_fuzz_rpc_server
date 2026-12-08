@@ -1,0 +1,12 @@
+project: savantenvs/ik_llama.cpp
+target: fuzz_rpc_server
+duration: 1200
+
+cmds:
+  - cmd: /mayhem/out/fuzz_rpc_server
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rpc_server/testsuite

@@ -1,0 +1,4 @@
+<think>x</think>
+<tool_call>get_time
+<arg_key>tz</arg_key>
+<arg_v
